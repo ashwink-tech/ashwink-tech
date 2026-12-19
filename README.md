@@ -5,7 +5,7 @@
 
 <br>
 
-I'm Ashwin, a test automation architect. For twelve years I've built the frameworks that tell a team whether it can ship: web, mobile and API. Lately I build the AI agents that write and repair those tests.
+I'm Ashwin, a test automation architect. Since 2012 I've built the frameworks that tell a team whether it can ship: web, mobile and API. Lately I build the AI agents that write and repair those tests.
 
 Currently growing **[mustfail](https://github.com/ashwink-tech/mustfail)**, a tool that finds the Playwright tests that stay green while your app is broken. →
 
