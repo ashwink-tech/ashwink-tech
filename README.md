@@ -22,11 +22,6 @@ Run `npx mustfail run` and it replays your suite while it fails or rewrites your
 <sub>CLAUDE CODE · MCP · PLAYWRIGHT · TYPESCRIPT</sub><br>
 I run a crew of AI agents, skills and hooks on a Playwright suite of 1,500+ specs for a multi-tenant SaaS platform. They turn a ticket into a scenario and a spec, sort a red pipeline into bugs and flakes, and fix flaky tests in their own worktrees. Guardrails check each change before it merges.
 
-**[selenium-auto-wait](https://github.com/ashwink-tech/selenium-auto-wait) — Selenium without waits**<br>
-<sub>JAVA · SELENIUM</sub><br>
-A utility that manages every web element wait, so your tests carry none.<br>
-[See the project →](https://github.com/ashwink-tech/selenium-auto-wait)
-
 <br>
 
 ### ✣ Repertoire
