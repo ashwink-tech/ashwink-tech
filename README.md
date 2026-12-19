@@ -1,35 +1,88 @@
-Hi all, I'm Ashwin
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="I break things; therefore they work. Ashwin Karangutkar, test automation architect, Mumbai.">
+</picture>
 
-A passionate Test Automation Architect having more than 12 years of experience in building automation frameworks for Web, Mobile and API's with Selenium, Playwright, Appium, Rest Assured and some other cool libraries and frameworks.  
+<br>
 
-- 💼 Actively looking for a new and exciting opportunity.  
-- 👯 I’m looking to collaborate on Test Automation.  
-- 💬 Ask me about Quality, Test Automation, CI/CD Integrations.
-- 📫 How to reach me: ashwin.karangutkar@gmail.com 
-- 😄 Pronouns: He/Him 
+I'm Ashwin, a test automation architect. For twelve years I've built the frameworks that tell a team whether it can ship: web, mobile and API. Lately I build the AI agents that write and repair those tests.
 
-<h3 align="left">Languages and Tools:</h3>
+Currently growing **[mustfail](https://github.com/ashwink-tech/mustfail)**, a tool that finds the Playwright tests that stay green while your app is broken. →
 
-[<img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" alt='java' height='40'>](https://www.oracle.com/java/technologies/)
-[<img src="https://img.icons8.com/color/48/000000/selenium-test-automation.png" alt='selenium' height='40'>](https://www.selenium.dev/)
-[<img src="https://rest-assured.io/img/logo-transparent.png" alt='restassured' height='40'>](https://rest-assured.io/)
-[<img src="https://cdn.worldvectorlogo.com/logos/appium.svg" alt='appium' height='40'>](https://appium.io/)
-[<img src="https://www.opencodez.com/wp-content/uploads/2019/12/cypress-logo.png" alt='cypress' height='40'>](https://www.cypress.io/)
-[<img src="https://images.g2crowd.com/uploads/product/image/large_detail/large_detail_c40984fae76060168e91322094f05421/cucumber.png" alt='cucumber' height='40'>](https://cucumber.io/)
-[<img src="https://howtodoinjava.com/wp-content/uploads/2014/12/TestNG.png" alt='testng' height='40'>](https://testng.org/)
-[<img src="https://jmeter.apache.org/images/apple-touch-icon.png" alt='jmeter' height='40'>](https://jmeter.apache.org/)
-[<img src="https://img.icons8.com/color/48/000000/docker.png" alt='docker' height='40'>](https://www.docker.com/)
-[<img src="https://img.icons8.com/color/48/000000/jenkins.png" alt='jenkins' height='40'>](https://www.jenkins.io/)
-[<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/TeamCity_Icon.png/1200px-TeamCity_Icon.png" alt='teamcity' height='40'>](https://www.jetbrains.com/teamcity/)
+<br>
 
-<h3 align="left">Blogs and Interviews:</h3>
+### ✣ The Work
 
-[<img src="https://img.icons8.com/color/48/000000/blogger.png" alt='blog' height='40'>](https://restservicestesting.blogspot.com/)
-[<img src="https://img.icons8.com/color/48/000000/interview.png" alt='interview' height='40'>](https://emnaayadi.com/2021/02/28/test-automation-journey/)
+**[mustfail](https://github.com/ashwink-tech/mustfail) — a test passes only when it fails**<br>
+<sub>MUTATION TESTING · FAULT INJECTION · PLAYWRIGHT · NPM</sub><br>
+Run `npx mustfail run` and it replays your suite while it fails or rewrites your API's responses. Each test gets a grade (decorative, weak, unproven or strong) and up to two fixes. You don't touch your tests or your config.<br>
+[See the project →](https://github.com/ashwink-tech/mustfail)
 
+**Agentic QA — a test suite that writes, triages and heals itself**<br>
+<sub>CLAUDE CODE · MCP · PLAYWRIGHT · TYPESCRIPT</sub><br>
+I run a crew of AI agents, skills and hooks on a Playwright suite of 1,500+ specs for a multi-tenant SaaS platform. They turn a ticket into a scenario and a spec, sort a red pipeline into bugs and flakes, and fix flaky tests in their own worktrees. Guardrails check each change before it merges.
 
-<h3 align="left">Connect with me at:</h3>
+**[selenium-auto-wait](https://github.com/ashwink-tech/selenium-auto-wait) — Selenium without waits**<br>
+<sub>JAVA · SELENIUM</sub><br>
+A utility that manages every web element wait, so your tests carry none.<br>
+[See the project →](https://github.com/ashwink-tech/selenium-auto-wait)
 
-[<img src="https://img.icons8.com/color/48/000000/linkedin.png" alt='linkedin' height='40'>](https://www.linkedin.com/in/ashwinkar/)
-[<img src="https://img.icons8.com/color/48/000000/twitter.png" alt='twitter' height='40'>](https://twitter.com/thashwin)
-[<img src="https://img.icons8.com/color/48/000000/internet--v1.png" alt='website' height='40'>](https://ashwink.tech/)
+<br>
+
+### ✣ Repertoire
+
+<sub>NOW</sub><br>
+![Playwright](https://img.shields.io/badge/Playwright-111?style=for-the-badge)
+![TypeScript](https://img.shields.io/badge/TypeScript-111?style=for-the-badge)
+![Node.js](https://img.shields.io/badge/Node.js-111?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-111?style=for-the-badge)
+![Kotlin](https://img.shields.io/badge/Kotlin-111?style=for-the-badge)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-111?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-111?style=for-the-badge)
+![Stryker](https://img.shields.io/badge/Stryker-111?style=for-the-badge)
+![axe-core](https://img.shields.io/badge/axe--core-111?style=for-the-badge)
+![Robolectric](https://img.shields.io/badge/Robolectric-111?style=for-the-badge)
+![MongoDB](https://img.shields.io/badge/MongoDB-111?style=for-the-badge)
+![ClickHouse](https://img.shields.io/badge/ClickHouse-111?style=for-the-badge)
+![GraphQL](https://img.shields.io/badge/GraphQL-111?style=for-the-badge)
+![GitLab CI](https://img.shields.io/badge/GitLab%20CI-111?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-111?style=for-the-badge)
+![pnpm](https://img.shields.io/badge/pnpm-111?style=for-the-badge)
+
+<sub>LONG-STANDING</sub><br>
+![Java](https://img.shields.io/badge/Java-111?style=for-the-badge)
+![Selenium](https://img.shields.io/badge/Selenium-111?style=for-the-badge)
+![Rest Assured](https://img.shields.io/badge/Rest%20Assured-111?style=for-the-badge)
+![Appium](https://img.shields.io/badge/Appium-111?style=for-the-badge)
+![Cypress](https://img.shields.io/badge/Cypress-111?style=for-the-badge)
+![Cucumber](https://img.shields.io/badge/Cucumber-111?style=for-the-badge)
+![TestNG](https://img.shields.io/badge/TestNG-111?style=for-the-badge)
+![JMeter](https://img.shields.io/badge/JMeter-111?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-111?style=for-the-badge)
+![Jenkins](https://img.shields.io/badge/Jenkins-111?style=for-the-badge)
+![TeamCity](https://img.shields.io/badge/TeamCity-111?style=for-the-badge)
+
+<br>
+
+### ✣ Practice
+
+**CI at scale.** Sharded GitLab pipelines, isolated retries, and flaky-test analytics that separate a real failure from noise.<br>
+**Locators that survive a redesign.** Self-healing locators, plus a heal history that flags dead selectors before they rot.<br>
+**Tests that prove something.** Mutation testing and fault injection, so a green run tells you the app works.<br>
+**Past the browser.** Android SDK contract tests with Robolectric and MockWebServer, WCAG ratchets on axe-core, load tests on messaging pipelines.<br>
+**AI in the loop.** Claude Code agents, skills, hooks and MCP servers, and evals for LLM and voice agents.
+
+<br>
+
+### ✣ Narrative
+
+[REST services testing](https://restservicestesting.blogspot.com/) — the blog →<br>
+[My test automation journey](https://emnaayadi.com/2021/02/28/test-automation-journey/) — an interview →
+
+<br>
+
+### ✣ Correspondence
+
+[LinkedIn](https://www.linkedin.com/in/ashwinkar/) · [X](https://x.com/thashwin) · [Email](mailto:ashwin.karangutkar@gmail.com)
+
+<sub>Open to conversations about test architecture roles. Thanks for visiting the workshop.</sub>
