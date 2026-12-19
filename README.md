@@ -7,7 +7,7 @@
 
 I'm Ashwin, a test automation architect. Since 2012 I've built the frameworks that tell a team whether it can ship: web, mobile and API. Lately I build the AI agents that write and repair those tests.
 
-Currently growing **[mustfail](https://github.com/ashwink-tech/mustfail)**, a tool that finds the Playwright tests that stay green while your app is broken. →
+Currently growing **[mustfail](https://github.com/ashwink-tech/mustfail)**, a tool that finds the Playwright tests that stay green while your app is broken.
 
 <br>
 
@@ -15,7 +15,7 @@ Currently growing **[mustfail](https://github.com/ashwink-tech/mustfail)**, a to
 
 **[mustfail](https://github.com/ashwink-tech/mustfail) — a test passes only when it fails**<br>
 <sub>MUTATION TESTING · FAULT INJECTION · PLAYWRIGHT · NPM</sub><br>
-Run `npx mustfail run` and it replays your suite while it fails or rewrites your API's responses. Each test gets a grade (decorative, weak, unproven or strong) and up to two fixes. You don't touch your tests or your config.<br>
+Run `npx mustfail run`. It reruns your suite while it fails or rewrites your API's responses, then grades each test from decorative to strong and suggests up to two fixes for the weak ones. You don't touch your tests or your config. Alpha, on npm.<br>
 [See the project →](https://github.com/ashwink-tech/mustfail)
 
 **Agentic QA — a test suite that writes, triages and heals itself**<br>
@@ -32,17 +32,18 @@ I run a crew of AI agents, skills and hooks on a Playwright suite of 1,500+ spec
 ![Node.js](https://img.shields.io/badge/Node.js-111?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-111?style=for-the-badge)
 ![Kotlin](https://img.shields.io/badge/Kotlin-111?style=for-the-badge)
+![Swift](https://img.shields.io/badge/Swift-111?style=for-the-badge)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-111?style=for-the-badge)
 ![MCP](https://img.shields.io/badge/MCP-111?style=for-the-badge)
 ![Stryker](https://img.shields.io/badge/Stryker-111?style=for-the-badge)
 ![axe-core](https://img.shields.io/badge/axe--core-111?style=for-the-badge)
 ![Robolectric](https://img.shields.io/badge/Robolectric-111?style=for-the-badge)
+![XCTest](https://img.shields.io/badge/XCTest-111?style=for-the-badge)
 ![MongoDB](https://img.shields.io/badge/MongoDB-111?style=for-the-badge)
 ![ClickHouse](https://img.shields.io/badge/ClickHouse-111?style=for-the-badge)
 ![GraphQL](https://img.shields.io/badge/GraphQL-111?style=for-the-badge)
 ![GitLab CI](https://img.shields.io/badge/GitLab%20CI-111?style=for-the-badge)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-111?style=for-the-badge)
-![pnpm](https://img.shields.io/badge/pnpm-111?style=for-the-badge)
 
 <sub>LONG-STANDING</sub><br>
 ![Java](https://img.shields.io/badge/Java-111?style=for-the-badge)
@@ -64,7 +65,7 @@ I run a crew of AI agents, skills and hooks on a Playwright suite of 1,500+ spec
 **CI at scale.** Sharded GitLab pipelines, isolated retries, and flaky-test analytics that separate a real failure from noise.<br>
 **Locators that survive a redesign.** Self-healing locators, plus a heal history that flags dead selectors before they rot.<br>
 **Tests that prove something.** Mutation testing and fault injection, so a green run tells you the app works.<br>
-**Past the browser.** Android SDK contract tests with Robolectric and MockWebServer, WCAG ratchets on axe-core, load tests on messaging pipelines.<br>
+**Past the browser.** Android and iOS SDK contract tests (Robolectric, MockWebServer, XCTest), axe-core accessibility audits that fail the build on new WCAG violations, and load tests on messaging pipelines.<br>
 **AI in the loop.** Claude Code agents, skills, hooks and MCP servers, and evals for LLM and voice agents.
 
 <br>
