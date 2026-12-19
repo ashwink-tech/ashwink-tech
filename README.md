@@ -9,25 +9,16 @@ I'm **Ashwin Karangutkar**, a test automation architect in Mumbai, India. Since 
 
 Currently growing **[mustfail](https://github.com/ashwink-tech/mustfail)**, an open-source tool that finds the Playwright tests that stay green while your app is broken.
 
-<br>
-
-### ✣ At a glance
-
-**Name:** Ashwin Karangutkar<br>
-**Role:** Test automation architect (also: SDET, QA automation engineer)<br>
-**Based in:** Mumbai, India<br>
-**In test automation since:** 2012<br>
-**Focus:** Playwright end-to-end frameworks, AI agents for QA, mutation testing, mobile SDK testing, CI/CD for large test suites<br>
-**Open source:** [mustfail](https://github.com/ashwink-tech/mustfail), published on [npm](https://www.npmjs.com/package/mustfail)<br>
-**Open to:** Conversations about test architecture roles
+<sub>ASHWIN KARANGUTKAR · TEST AUTOMATION ARCHITECT · SDET · QA AUTOMATION · MUMBAI, INDIA · EST. 2012</sub>
 
 <br>
 
-### ✣ The Work — projects
+### ✣ The Work
+<sub>SELECTED PROJECTS</sub>
 
 **[mustfail](https://github.com/ashwink-tech/mustfail) — a test passes only when it fails**<br>
-<sub>MUTATION TESTING · FAULT INJECTION · PLAYWRIGHT · NPM</sub><br>
-Run `npx mustfail run`. It reruns your suite while it fails or rewrites your API's responses, then grades each test from decorative to strong and suggests up to two fixes for the weak ones. You don't touch your tests or your config. Alpha, on npm.<br>
+<sub>MUTATION TESTING · FAULT INJECTION · PLAYWRIGHT · OPEN SOURCE ON NPM</sub><br>
+Run `npx mustfail run`. It reruns your suite while it fails or rewrites your API's responses, then grades each test from decorative to strong and suggests up to two fixes for the weak ones. You don't touch your tests or your config. Alpha, on [npm](https://www.npmjs.com/package/mustfail).<br>
 [See the project →](https://github.com/ashwink-tech/mustfail)
 
 **Agentic QA — AI agents that write, triage and heal a test suite**<br>
@@ -36,41 +27,45 @@ I run a crew of AI agents, skills and hooks on a Playwright suite of 1,500+ spec
 
 <br>
 
-### ✣ Repertoire — skills and tools
+### ✣ Repertoire
+<sub>SKILLS AND TOOLS</sub>
 
-| Area | Tools |
-|---|---|
-| Web and E2E | Playwright, Selenium WebDriver, Cypress, Cucumber, TestNG |
-| Mobile | Appium; Android SDK testing (Kotlin, Robolectric, MockWebServer); iOS SDK testing (Swift, XCTest) |
-| API | Rest Assured, Playwright API testing, GraphQL |
-| AI in testing | Claude Code agents, skills and hooks; MCP servers; LLM and voice-agent evals; self-healing locators |
-| Test quality | Mutation testing (Stryker, mustfail), fault injection, flaky-test analysis |
-| Accessibility and load | axe-core (WCAG), JMeter, load testing |
-| Languages | TypeScript, JavaScript (Node.js), Java, Kotlin, Swift, Python |
-| CI/CD | GitLab CI, GitHub Actions, Jenkins, TeamCity, Docker |
-| Data | MongoDB, ClickHouse |
+**Web.** Playwright, Selenium WebDriver, Cypress, Cucumber, TestNG.<br>
+**Mobile.** Appium. Android SDK testing with Kotlin, Robolectric and MockWebServer. iOS SDK testing with Swift and XCTest.<br>
+**API.** Rest Assured, Playwright API testing, GraphQL.<br>
+**AI in testing.** Claude Code agents, skills and hooks. MCP servers. LLM and voice-agent evals. Self-healing locators.<br>
+**Test quality.** Mutation testing with Stryker and mustfail, fault injection, flaky-test analysis.<br>
+**Accessibility and load.** axe-core for WCAG, JMeter, load testing.<br>
+**Languages.** TypeScript, JavaScript (Node.js), Java, Kotlin, Swift, Python.<br>
+**CI/CD.** GitLab CI, GitHub Actions, Jenkins, TeamCity, Docker.<br>
+**Data.** MongoDB, ClickHouse.
 
 <br>
 
-### ✣ Practice — what I do
+### ✣ Practice
+<sub>WHAT I DO FOR TEAMS</sub>
 
 **CI at scale.** Test sharding across GitLab pipelines, isolated retries, and flaky-test analytics that separate a real failure from noise.<br>
 **Locators that survive a redesign.** Self-healing locators, plus a heal history that flags dead selectors before they rot.<br>
 **Tests that prove something.** Mutation testing and fault injection, so a green run tells you the app works.<br>
-**Past the browser.** Android and iOS SDK contract tests (Robolectric, MockWebServer, XCTest), axe-core accessibility audits that fail the build on new WCAG violations, and load tests on messaging pipelines.<br>
+**Past the browser.** Android and iOS SDK contract tests, axe-core accessibility audits that fail the build on new WCAG violations, and load tests on messaging pipelines.<br>
 **AI in the loop.** Claude Code agents, skills, hooks and MCP servers, and evals for LLM and voice agents.
 
 <br>
 
-### ✣ Narrative — writing and interviews
+### ✣ Narrative
+<sub>WRITING AND INTERVIEWS</sub>
 
 [REST services testing](https://restservicestesting.blogspot.com/) — my blog on REST API test automation →<br>
 [Master your test automation journey](https://emnaayadi.com/2021/02/28/test-automation-journey/) — an interview with Emna Ayadi →
 
 <br>
 
-### ✣ Correspondence — contact
+### ✣ Correspondence
+<sub>CONTACT</sub>
 
 [LinkedIn](https://www.linkedin.com/in/ashwinkar/) · [X](https://x.com/thashwin) · [Email](mailto:ashwin.karangutkar@gmail.com)
 
-<sub>Open to conversations about test architecture roles. Thanks for visiting the workshop.</sub>
+Open to conversations about test architecture roles.
+
+<sub>THANK YOU FOR VISITING THE WORKSHOP.</sub>
